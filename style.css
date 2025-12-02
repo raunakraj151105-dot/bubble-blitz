@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Helvetica;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    
+   
+    
+}
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    background: rgb(202 , 238 , 202);
+}
+.panel{
+    height : 80%;
+    width: 80%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.paneltop{
+    padding : 0px 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    height: 80px;
+    width: 100%;
+   
+    
+    background : rgb(72, 104, 72);
+   
+}
+.paneltop h2{
+    color: white;
+    font-weight: 550;
+    font-size: 22px;
+}
+.elem{
+    
+    display: flex;
+    align-items: center;
+    gap : 20px;
+}
+.box{
+ 
+    background-color: #fff;
+    padding : 7px  15px ;
+    border-radius: 9px;
+    font-weight: 500;
+    color: rgb(18 , 119 , 57);
+    font-size: 22px;
+}
+.panelbottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding :20px 20px;
+    height: calc(100% - 80px);
+    width: 100%;
+    background: rgb(230, 255, 230);
+    
+    
+}
+.bubble{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color: rgb(72, 104, 72);
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    margin: 7px;
+
+
+}
+.bubble:hover{
+    cursor: pointer;
+    background-color: rgb(33, 63, 44);
+}
