@@ -14,7 +14,7 @@ function makebubble() {
 }
 
 function settime() {
-    let timer = 20;
+    let timer = 45;
     document.querySelector("#tim").textContent = timer;
 
     timeint = setInterval(() => {
